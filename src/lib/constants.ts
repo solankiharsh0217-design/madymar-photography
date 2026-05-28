@@ -1,0 +1,68 @@
+export const SITE = {
+  name: "Madymar Photography",
+  tagline: "Fotografa specializzata in ritratti di gravidanza, newborn, bambini, famiglia, body projection e boudoir a Varese",
+  phone: "+39 392 9915003",
+  phoneLink: "tel:+393929915003",
+  email: "madymar@yahoo.com",
+  emailLink: "mailto:madymar@yahoo.com",
+  whatsapp: "https://wa.me/393929915003",
+  piva: "03697480121",
+  address: "Varese, Italia",
+  social: {
+    facebook: "https://www.facebook.com/madymarphotography",
+    instagram: "https://www.instagram.com/madymarfoto/",
+    youtube: "https://youtube.com/channel/UCD5Tflevpuv6cpOX7vqdnfw",
+    pinterest: "https://www.pinterest.it/madym101/_saved/",
+  },
+} as const;
+
+export const SERVICES = [
+  {
+    slug: "newborn",
+    title: "Newborn",
+    shortTitle: "Newborn",
+    description: "Il ritratto che rimane per sempre. I regali più belli per i nostri figli.",
+    icon: "Baby",
+    color: "#F2C4CE",
+  },
+  {
+    slug: "maternity",
+    title: "Maternity",
+    shortTitle: "Maternity",
+    description: "La gravidanza è un momento davvero magico. Ogni madre merita di poter avere un ricordo così.",
+    icon: "Heart",
+    color: "#E8A0B0",
+  },
+  {
+    slug: "smash-cake",
+    title: "Smash Cake",
+    shortTitle: "Smash Cake",
+    description: "Un'esperienza divertente e spensierata per festeggiare il primo compleanno.",
+    icon: "Cake",
+    color: "#D4A574",
+  },
+  {
+    slug: "fine-art",
+    title: "Fine Art",
+    shortTitle: "Fine Art",
+    description: "Quando la fotografia incontra l'arte. Ritratti unici che evocano i dipinti d'epoca.",
+    icon: "Palette",
+    color: "#C4A882",
+  },
+  {
+    slug: "boudoir",
+    title: "Boudoir",
+    shortTitle: "Boudoir",
+    description: "Esalta la tua bellezza e sensualità, con classe e senza mai cadere nel volgare.",
+    icon: "Sparkles",
+    color: "#E8A0B0",
+  },
+  {
+    slug: "body-projection",
+    title: "Body Projection",
+    shortTitle: "Body Projection",
+    description: "Un'esperienza unica. Forme e colori si adagiano sulla pelle trasformandola in un'opera d'arte.",
+    icon: "Stars",
+    color: "#D4A574",
+  },
+] as const;
